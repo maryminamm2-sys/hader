@@ -93,6 +93,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     try {
+      const demoEvent = typeof MOCK_EVENTS !== 'undefined' ? MOCK_EVENTS.find((e) => e._id === eventId) : null;
+      if (demoEvent) { renderEvent(demoEvent); return; }
       const data = await apiRequest(`/api/events/${encodeURIComponent(eventId)}`);
       renderEvent(data.event);
     } catch (error) {
