@@ -1,3 +1,4 @@
+alert("ملف الديمو اشتغل");
 (function(){
   const demo = [
     {id:1, title:"ورشة أساسيات البرمجة", description:"تعلم أساسيات البرمجة من الصفر بطريقة عملية وممتعة.", date:"2026-12-10T17:00:00", location:"القاهرة", category:"تقنية", price:0, capacity:50, image:"https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=800&q=80"},
@@ -12,7 +13,9 @@
         if(r && r.data && r.data.length) return r;
         if(Array.isArray(r) && r.length) return {success:true, data:r};
       }catch(e){}
-      return {success:true, data:demo};
+      return {success:true, data:[STRIPPED]
     };
+  } else {
+    alert("مشكلة: api مش موجود");
   }
 })();
