@@ -66,7 +66,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="progress-fill ${isFull ? 'full' : ''}" style="width: ${fillPercent}%"></div>
               </div>
 
-              <a href="public/event.html?id=${encodeURIComponent(event._id)}" class="btn ${isFull ? 'btn-outline' : 'btn-primary'} btn-block">
+              <a href=event.html?id=${encodeURIComponent(event._id)}" class="btn ${isFull ? 'btn-outline' : 'btn-primary'} btn-block">
                 ${isFull ? 'عرض التفاصيل' : 'عرض التفاصيل والتسجيل'}
               </a>
             </div>
