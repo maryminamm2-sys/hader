@@ -4,10 +4,14 @@
     {id:2, title:"يوم رياضي للعائلات", description:"أنشطة رياضية وترفيهية لكل أفراد الأسرة.", date:"2026-12-12T10:00:00", location:"الجيزة", category:"رياضة", price:50, capacity:100, image:"https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800&q=80"},
     {id:3, title:"معرض الفنون التشكيلية", description:"أعمال فنية مميزة لفنانين شباب من كل المحافظات.", date:"2026-12-15T18:00:00", location:"الإسكندرية", category:"فنون", price:30, capacity:80, image:"https://images.unsplash.com/photo-1531058020387-3be344556be6?w=800&q=80"}
   ];
-  const orig = window.api && window.api.getEvents;
   if(window.api){
+    const orig = window.api.getEvents;
     window.api.getEvents = async function(){
-      try{ const r = await orig.apply(this, arguments); if(r && (r.data?.length || r.length)) return r; }catch(e){}
+      try{
+        const r = await orig.apply(this, arguments);
+        if(r && r.data && r.data.length) return r;
+        if(Array.isArray(r) && r.length) return {success:true, data:r};
+      }catch(e){}
       return {success:true, data:demo};
     };
   }
