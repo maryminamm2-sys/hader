@@ -7,7 +7,26 @@ window.MOCK_EVENTS = [
         location: 'القاهرة',
         price: 0,
         image: ''
-    }
+    },
+    {
+        _id: 'demo2',
+        title: 'ورشة رسم للمبتدئين',
+        description: 'ورشة لتعلم أساسيات الرسم والتلوين',
+        date: new Date().toISOString(),
+        location: 'القاهرة',
+        price: 50,
+        image: ''
+    },
+    {
+        _id: 'demo3',
+        title: 'حفلة موسيقى',
+        description: 'ليلة موسيقى حية مع فرقة شبابية',
+        date: new Date().toISOString(),
+        location: 'الإسكندرية',
+        price: 100,
+        image: ''
+    },
+
 ];
 
 const _realFetch = window.fetch.bind(window);
