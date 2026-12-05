@@ -1,0 +1,19 @@
+{
+  "name": "hader-events",
+  "version": "1.0.0",
+  "description": "Hader – حاضر | منصة متكاملة لإدارة الفعاليات والتسجيل",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}
