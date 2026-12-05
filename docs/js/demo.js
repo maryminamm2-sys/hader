@@ -1,2 +1,1 @@
-alert("demo works");
-if (typeof window.api === "undefined") { alert("api missing"); } else { alert("api ok"); }
+document.body.innerHTML = "<h1>DEMO OK - API: " + (typeof window.api) + "</h1>" + document.body.innerHTML;
